@@ -5,6 +5,8 @@
 
 App de produtividade offline com board diário de widgets, calendário e métricas de foco, com os dados salvos no navegador.
 
+**Status** · Em uso
+
 **Destaques**
 
 - Board diário com widgets arrastáveis e redimensionáveis (Pomodoro, checklist, anotação, imagem e hábito); widgets fixados passam automaticamente para o dia seguinte.
